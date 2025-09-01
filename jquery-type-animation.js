@@ -1,3 +1,14 @@
+/*!
+ * jQuery Type Animation Plugin v1.0.0
+ * https://github.com/charlesmigrino/jquery-type-animation/
+ *
+ * Copyright (c) 2025 Charles Migrino
+ * Released under the MIT License
+ *
+ * Description:
+ * A lightweight jQuery plugin for typewriter-style text animations.
+ */
+
 function animate_type(container, html_or_text, speed)
 {
   var speed = speed || 5;
